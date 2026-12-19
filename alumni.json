@@ -60,7 +60,7 @@
     "links": {
       "Website": "https://ismailalkamal.com"
     },
-    "photo": null
+    "photo": "images/Ismail_AlKamal.jpeg"
   },
   {
     "id": "tyler-bosford",
@@ -186,7 +186,7 @@
       }
     ],
     "links": {},
-    "photo": null
+    "photo": "images/ben_chen.png"
   },
   {
     "id": "josh-falconer",
@@ -260,7 +260,7 @@
       }
     ],
     "links": {},
-    "photo": null
+    "photo": "images/josh_falconer.png"
   },
   {
     "id": "james-giannoni",
@@ -322,7 +322,7 @@
       }
     ],
     "links": {},
-    "photo": null
+    "photo": "images/james_giannoni.jpeg"
   },
   {
     "id": "yan-gu",
@@ -389,7 +389,7 @@
     "links": {
       "LinkedIn": "https://www.linkedin.com/in/gu-yan/"
     },
-    "photo": null
+    "photo": "images/yan_gu.jpeg"
   },
   {
     "id": "tiffany-larue",
@@ -451,7 +451,7 @@
       }
     ],
     "links": {},
-    "photo": null
+    "photo": "images/tiffany_larue.jpeg"
   },
   {
     "id": "ashley-pannullo",
@@ -512,7 +512,7 @@
       "LinkedIn": "https://linkedin.com/in/ashley-pannullo/",
       "GitHub": "https://github.com/ashleyp97"
     },
-    "photo": null
+    "photo": "images/ashley_pannullo.jpeg"
   },
   {
     "id": "alana-brooke-powell",
@@ -569,7 +569,7 @@
       }
     ],
     "links": {},
-    "photo": null
+    "photo": "images/alana_powell.jpeg"
   },
   {
     "id": "sergio-fabricio-rojas-aguilar",
@@ -633,7 +633,7 @@
     "links": {
       "GitHub": "https://github.com/Sergrojas29"
     },
-    "photo": null
+    "photo": "images/sergio_rojas-aguilar.png"
   },
   {
     "id": "brianna-rowe",
@@ -696,7 +696,7 @@
     "links": {
       "LinkedIn": "https://www.linkedin.com/in/bri-rowe-894489174"
     },
-    "photo": null
+    "photo": "images/bri_rowe.png"
   },
   {
     "id": "samer-shehab",
@@ -756,7 +756,7 @@
       }
     ],
     "links": {},
-    "photo": null
+    "photo": "images/samer_shehab.jpeg"
   },
   {
     "id": "elysha-smith",
@@ -813,7 +813,7 @@
     "links": {
       "GitHub": "https://github.com/elsm2558"
     },
-    "photo": null
+    "photo": "images/elysha_smith.jpeg"
   },
   {
     "id": "sarah-suliman",
@@ -874,7 +874,7 @@
       }
     ],
     "links": {},
-    "photo": null
+    "photo": "images/sarah_suliman.png"
   },
   {
     "id": "lisa-wilder",
@@ -939,7 +939,7 @@
       "LinkedIn": "https://linkedin.com/in/lisa-wilder-dev",
       "GitHub": "https://github.com/Wilder407"
     },
-    "photo": null
+    "photo": "images/lisa_wilder.jpeg"
   },
   {
     "id": "johann-zaroli",
@@ -1011,6 +1011,6 @@
     "links": {
       "Project website": "https://app.prospectorz.com"
     },
-    "photo": null
+    "photo": "images/johann_zaroli.jpeg"
   }
 ]
