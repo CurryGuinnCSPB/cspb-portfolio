@@ -1,0 +1,1016 @@
+[
+  {
+    "id": "ismail-alkamal",
+    "name": "Ismail AlKamal",
+    "focus": "Engineering, cloud architecture & entrepreneurship",
+    "background": "Engineering & architecture",
+    "prior_discipline": "Electronics & electrical engineering",
+    "graduation": null,
+    "summary": "An engineer and technology entrepreneur with experience delivering complex projects in construction, enterprise software and connected systems. His technical and leadership work spans cloud architecture, IoT product development and enterprise asset management.",
+    "skills": [
+      "JavaScript",
+      "Node.js",
+      "C",
+      "AWS",
+      "IoT",
+      "Cloud architecture"
+    ],
+    "interests": [
+      "Cloud & systems",
+      "Product & technology"
+    ],
+    "education": [
+      {
+        "degree": "B.S. Applied Computer Science",
+        "school": "University of Colorado Boulder"
+      },
+      {
+        "degree": "M.Eng. Electrical & Computer Engineering",
+        "school": "American University of Beirut"
+      },
+      {
+        "degree": "B.Eng. Electronics Engineering",
+        "school": "University of Aleppo"
+      }
+    ],
+    "experience": [
+      {
+        "title": "CEO · Nawatt",
+        "description": "Leads technology and construction-related businesses across multiple markets."
+      },
+      {
+        "title": "CIO · Iotviation",
+        "description": "Designed and implemented hardware and software architecture for a connected aviation product."
+      },
+      {
+        "title": "Mentor · MIT Professional Education and Udacity",
+        "description": "Mentors learners in Industry 4.0 and JavaScript development."
+      }
+    ],
+    "projects": [
+      {
+        "title": "Masteri",
+        "description": "Developed enterprise asset management software for commercial real estate."
+      },
+      {
+        "title": "Connected systems",
+        "description": "Designed an IoT architecture using cloud services, wireless connectivity and video streaming."
+      }
+    ],
+    "links": {
+      "Website": "https://ismailalkamal.com"
+    },
+    "photo": null
+  },
+  {
+    "id": "tyler-bosford",
+    "name": "Tyler Bosford",
+    "focus": "Cybersecurity & technical project leadership",
+    "background": "Military & operations",
+    "prior_discipline": "Cybersecurity & information systems",
+    "graduation": null,
+    "summary": "Technical project leader with over a decade of military operational and leadership experience. Combines expertise in cybersecurity and technical systems with software development, project management and cross-functional coordination.",
+    "skills": [
+      "C++",
+      "Python",
+      "C",
+      "Linux",
+      "Git",
+      "Cryptography"
+    ],
+    "interests": [
+      "Security",
+      "Cloud & systems",
+      "Software engineering"
+    ],
+    "education": [
+      {
+        "degree": "B.S. Computer Science",
+        "school": "University of Colorado Boulder · In progress in resume"
+      },
+      {
+        "degree": "M.S. Cybersecurity",
+        "school": "Regent University · 2023"
+      },
+      {
+        "degree": "B.S. Information Systems Technology",
+        "school": "Regent University · 2021"
+      },
+      {
+        "degree": "A.S. Strategic Operations Management",
+        "school": "Community College of the Air Force · 2025"
+      }
+    ],
+    "experience": [
+      {
+        "title": "Technical Project & Compliance Lead · U.S. Air Force",
+        "description": "Coordinated multidisciplinary projects and compliance work across teams."
+      },
+      {
+        "title": "Operations Project Lead · U.S. Air Force",
+        "description": "Led modernization and standardization of a $1.3 million technical asset portfolio."
+      }
+    ],
+    "projects": [
+      {
+        "title": "Network firewall",
+        "description": "Implemented a stateless IPv4 firewall using trie-based data structures and longest-prefix matching."
+      },
+      {
+        "title": "UNIX shell",
+        "description": "Implemented a C shell supporting job control, background processes, pipelines and I/O redirection."
+      },
+      {
+        "title": "RSA cryptography",
+        "description": "Built a Python implementation of RSA encryption, decryption and key generation."
+      }
+    ],
+    "links": {
+      "LinkedIn": "https://linkedin.com/in/tyler-bosford",
+      "GitHub": "https://github.com/Tylebos"
+    },
+    "photo": null
+  },
+  {
+    "id": "benjamin-ben-chen",
+    "name": "Benjamin (Ben) Chen",
+    "focus": "Machine learning & AI research",
+    "background": "Business & technology",
+    "prior_discipline": "Political science",
+    "graduation": "Expected 2026",
+    "summary": "Combines technical recruiting experience in AI and software engineering with hands-on machine learning research. His independent projects include vision-language models, sentiment analysis and reproducible model evaluation.",
+    "skills": [
+      "Python",
+      "C++",
+      "PyTorch",
+      "Transformers",
+      "SQL",
+      "scikit-learn"
+    ],
+    "interests": [
+      "AI & machine learning",
+      "Research & data"
+    ],
+    "education": [
+      {
+        "degree": "B.S. Applied Computer Science",
+        "school": "University of Colorado Boulder · Expected 2026"
+      },
+      {
+        "degree": "B.A. Political Science",
+        "school": "University of California, Santa Barbara · 2020"
+      }
+    ],
+    "experience": [
+      {
+        "title": "Head of Software Recruiting · Etched AI",
+        "description": "Helped scale a software engineering organization and developed hiring pipelines for firmware, inference and ML research."
+      },
+      {
+        "title": "Senior AI Recruiter & Data Analyst · Tesla",
+        "description": "Supported recruiting for AI and robotics teams and developed Python-based analytical tools."
+      }
+    ],
+    "projects": [
+      {
+        "title": "Vision-language model research",
+        "description": "Reproduced a multimodal scorer–generator approach and conducted controlled evaluation and ablation experiments."
+      },
+      {
+        "title": "Sentiment analysis evaluation",
+        "description": "Compared DistilBERT and RoBERTa through a reproducible training and evaluation pipeline."
+      },
+      {
+        "title": "Maze solver",
+        "description": "Implemented Dijkstra’s algorithm in C++ with a heap-based priority queue."
+      }
+    ],
+    "links": {},
+    "photo": null
+  },
+  {
+    "id": "josh-falconer",
+    "name": "Josh Falconer",
+    "focus": "Knowledge graphs & semantic architecture",
+    "background": "Humanities & information",
+    "prior_discipline": "Library science, languages & philosophy",
+    "graduation": null,
+    "summary": "Semantic architect with two decades of experience organizing knowledge across media, publishing and data platforms. His computing work connects formal ontologies, enterprise knowledge graphs, language technology and information architecture.",
+    "skills": [
+      "Python",
+      "SQL",
+      "SPARQL",
+      "RDF",
+      "OWL",
+      "Neo4j"
+    ],
+    "interests": [
+      "AI & machine learning",
+      "Research & data",
+      "Software engineering"
+    ],
+    "education": [
+      {
+        "degree": "B.S. Applied Computer Science",
+        "school": "University of Colorado Boulder · In progress in resume"
+      },
+      {
+        "degree": "M.S. Library & Information Science",
+        "school": "University of Illinois Urbana-Champaign · 2022"
+      },
+      {
+        "degree": "M.A. Semitic Languages & Literatures",
+        "school": "Catholic University of America · 2016"
+      },
+      {
+        "degree": "M.St. Syriac Studies",
+        "school": "University of Oxford · 2013"
+      },
+      {
+        "degree": "M.A. Liberal Arts",
+        "school": "St. John’s College · 2012"
+      },
+      {
+        "degree": "B.A. Philosophy; B.A. Art",
+        "school": "University of California, Santa Barbara · 2010"
+      }
+    ],
+    "experience": [
+      {
+        "title": "Senior Ontologist · Bloomberg",
+        "description": "Developed governance practices, event models and enterprise knowledge graph infrastructure."
+      },
+      {
+        "title": "Ontologist · Indeed",
+        "description": "Co-led migration to a Neo4j knowledge graph and supported multilingual taxonomy development."
+      },
+      {
+        "title": "Manuscript Cataloger · Library of Congress and HMML",
+        "description": "Cataloged manuscripts using standardized controlled vocabularies."
+      }
+    ],
+    "projects": [
+      {
+        "title": "Knowledge graph evaluation",
+        "description": "Built a regression testing framework using competency questions to assess graph performance."
+      },
+      {
+        "title": "Information extraction",
+        "description": "Engineered a transformer-based extraction pipeline with SHACL validation."
+      }
+    ],
+    "links": {},
+    "photo": null
+  },
+  {
+    "id": "james-giannoni",
+    "name": "James Giannoni",
+    "focus": "Data pipelines & systems optimization",
+    "background": "Arts & communications",
+    "prior_discipline": "Music performance",
+    "graduation": "April 2026 (reported)",
+    "summary": "Computer science graduate with a background in music performance, technical staffing and real estate. His interests include systems, fault tolerance and automation, with practical experience building data collection and integration pipelines.",
+    "skills": [
+      "Python",
+      "SQL",
+      "C++",
+      "AWS",
+      "Selenium",
+      "Tableau"
+    ],
+    "interests": [
+      "Research & data",
+      "Cloud & systems",
+      "Software engineering"
+    ],
+    "education": [
+      {
+        "degree": "Post-Baccalaureate Applied Computer Science",
+        "school": "University of Colorado Boulder · April 2026"
+      },
+      {
+        "degree": "Bachelor’s in Music Performance",
+        "school": "Berklee College of Music · 2016"
+      },
+      {
+        "degree": "Video Game Audio training",
+        "school": "School of Video Game Audio · 2020–2021"
+      }
+    ],
+    "experience": [
+      {
+        "title": "Data Pipeline Consultant · BluFetch",
+        "description": "Built a property data collection and transformation pipeline for a real estate investment startup."
+      },
+      {
+        "title": "Senior Game Recruiter · Onward Play",
+        "description": "Recruited technical and creative staff for video game studios."
+      },
+      {
+        "title": "Property Manager · Oak & Vine Property Management",
+        "description": "Experience in property operations and real estate."
+      }
+    ],
+    "projects": [
+      {
+        "title": "Property data pipeline",
+        "description": "Collected county property data and normalized it for downstream API and CRM use."
+      },
+      {
+        "title": "Workflow automation",
+        "description": "Automated updates to shared spreadsheets used in property investment workflows."
+      }
+    ],
+    "links": {},
+    "photo": null
+  },
+  {
+    "id": "yan-gu",
+    "name": "Yan Gu",
+    "focus": "AI-informed product management & risk platforms",
+    "background": "Business & technology",
+    "prior_discipline": "Atmospheric & climate sciences, MBA",
+    "graduation": "Expected 2026",
+    "summary": "Technical product manager with experience in payments, risk platforms and AI-enabled product development. Her education combines atmospheric and climate sciences, an MBA and computer science, while her work connects engineering teams with business objectives.",
+    "skills": [
+      "AI/ML",
+      "Product management",
+      "Risk analytics",
+      "A/B testing",
+      "Computer vision"
+    ],
+    "interests": [
+      "Product & technology",
+      "AI & machine learning",
+      "Research & data"
+    ],
+    "education": [
+      {
+        "degree": "B.S. Computer Science",
+        "school": "University of Colorado Boulder · Expected 2026"
+      },
+      {
+        "degree": "MBA",
+        "school": "INSEAD · 2020"
+      },
+      {
+        "degree": "M.A. Climate Sciences",
+        "school": "Columbia University · 2013"
+      },
+      {
+        "degree": "B.S. Atmospheric Sciences",
+        "school": "Nanjing University · 2012"
+      }
+    ],
+    "experience": [
+      {
+        "title": "Senior Technical Product Manager · eBay",
+        "description": "Led payment, risk and content moderation product initiatives."
+      },
+      {
+        "title": "Product Manager · Ping An Technology",
+        "description": "Led a cross-functional team developing automated portfolio management products."
+      },
+      {
+        "title": "Banking and investment operations · Citibank and Wells Fargo",
+        "description": "Managed banking products and performed investment portfolio reporting."
+      }
+    ],
+    "projects": [
+      {
+        "title": "AI content moderation",
+        "description": "Led product development for automated content moderation using computer vision and machine learning."
+      },
+      {
+        "title": "Payments and risk platform",
+        "description": "Launched foreign exchange settlement improvements and managed risk platform capabilities."
+      }
+    ],
+    "links": {
+      "LinkedIn": "https://www.linkedin.com/in/gu-yan/"
+    },
+    "photo": null
+  },
+  {
+    "id": "tiffany-larue",
+    "name": "Tiffany LaRue",
+    "focus": "Technical program management & product systems",
+    "background": "Business & technology",
+    "prior_discipline": "Mass communications & information systems",
+    "graduation": null,
+    "summary": "Technical program manager with over a decade of experience in product systems, process improvement and cross-functional technology delivery. Combines communications and information systems experience with computer science and hands-on analytics and automation skills.",
+    "skills": [
+      "Python",
+      "C++",
+      "SQL",
+      "Salesforce",
+      "Tableau",
+      "Agile"
+    ],
+    "interests": [
+      "Product & technology",
+      "Research & data",
+      "Software engineering"
+    ],
+    "education": [
+      {
+        "degree": "B.S. Applied Computer Science",
+        "school": "University of Colorado Boulder · In progress in resume"
+      },
+      {
+        "degree": "MBA coursework, Information Systems",
+        "school": "University of Maryland · 2017–2018"
+      },
+      {
+        "degree": "B.A. Mass Communications",
+        "school": "UC Berkeley · 2008"
+      }
+    ],
+    "experience": [
+      {
+        "title": "Technical Project Manager · Meta (contractor)",
+        "description": "Managed projects and integrations for tools supporting AR/VR content teams."
+      },
+      {
+        "title": "Manager, Technical Enablement · Teradata",
+        "description": "Led technical enablement and coordinated multiple systems and workstreams."
+      },
+      {
+        "title": "Product Consultant · Federal Reserve Bank of San Francisco",
+        "description": "Supported customer onboarding and releases for data platform solutions."
+      }
+    ],
+    "projects": [
+      {
+        "title": "Content tools program",
+        "description": "Coordinated functional requirements, feature releases and integrations across enterprise tools."
+      },
+      {
+        "title": "Technical enablement",
+        "description": "Developed programs and processes supporting technology adoption and release readiness."
+      }
+    ],
+    "links": {},
+    "photo": null
+  },
+  {
+    "id": "ashley-pannullo",
+    "name": "Ashley Pannullo",
+    "focus": "Educational robotics & software development",
+    "background": "Arts & communications",
+    "prior_discipline": "Communications",
+    "graduation": "Expected May 2027",
+    "summary": "Communications graduate with experience in digital marketing and project management, now developing software and exploring human–robot interaction. Her work includes educational robotics, application development and internal workflow automation.",
+    "skills": [
+      "Python",
+      "C++",
+      "C#",
+      "ROS2",
+      "Flask",
+      "JavaScript"
+    ],
+    "interests": [
+      "Robotics",
+      "Software engineering",
+      "Product & technology"
+    ],
+    "education": [
+      {
+        "degree": "Post-Baccalaureate Computer Science",
+        "school": "University of Colorado Boulder · Expected May 2027"
+      },
+      {
+        "degree": "B.A. Communications",
+        "school": "Adelphi University · 2021"
+      }
+    ],
+    "experience": [
+      {
+        "title": "Robotics Research Volunteer · NYIT",
+        "description": "Developed educational software for robotics classroom studies and assisted with robot software migration."
+      },
+      {
+        "title": "Account Manager / Project Manager · AdVenture Media Group",
+        "description": "Manages onboarding and account operations, and has built tools automating internal workflows."
+      }
+    ],
+    "projects": [
+      {
+        "title": "E.R.R.S.E.L.A. educational robotics",
+        "description": "Built a C# application for delivery tasks and prepared a research manuscript describing classroom evaluations."
+      },
+      {
+        "title": "Hobby tracker",
+        "description": "Developed a Flask backend for a collaborative web application with authentication and data storage."
+      },
+      {
+        "title": "Workflow automation",
+        "description": "Created scripts for onboarding, document creation and creative support workflows."
+      }
+    ],
+    "links": {
+      "LinkedIn": "https://linkedin.com/in/ashley-pannullo/",
+      "GitHub": "https://github.com/ashleyp97"
+    },
+    "photo": null
+  },
+  {
+    "id": "alana-brooke-powell",
+    "name": "Alana Brooke Powell",
+    "focus": "Environmental science & computational research",
+    "background": "Science & healthcare",
+    "prior_discipline": "Environmental science & biology",
+    "graduation": "Expected December 2026",
+    "summary": "Environmental scientist with experience in laboratory and field research, scientific writing, geospatial analysis and data management. Her computing studies complement a background in environmental science, statistical modeling and multivariate research.",
+    "skills": [
+      "Python",
+      "C++",
+      "R",
+      "MATLAB",
+      "GIS",
+      "Tableau"
+    ],
+    "interests": [
+      "Research & data",
+      "Software engineering"
+    ],
+    "education": [
+      {
+        "degree": "B.S. Computer Science",
+        "school": "University of Colorado Boulder · Expected December 2026"
+      },
+      {
+        "degree": "B.S. Environmental Science; minor in Biological Sciences",
+        "school": "Florida State University"
+      }
+    ],
+    "experience": [
+      {
+        "title": "Environmental Scientist · TerraGraphics Environmental Engineering",
+        "description": "Conducts deliverable-focused research and manages multivariable data sets."
+      },
+      {
+        "title": "Environmental Field Technician & Analyst · Pace Analytical",
+        "description": "Collected environmental water samples, analyzed measurements and compiled reports."
+      },
+      {
+        "title": "Undergraduate Research Assistant · Florida State University",
+        "description": "Participated in laboratory and field research spanning carbon sequestration, geophysics and marine biology."
+      }
+    ],
+    "projects": [
+      {
+        "title": "Salt marsh carbon sequestration",
+        "description": "Analyzed peat samples using infrared spectroscopy and statistical model fitting in R."
+      },
+      {
+        "title": "Geophysical modeling",
+        "description": "Used GravMag to model subsurface density in the Pedro Miguel fault region."
+      }
+    ],
+    "links": {},
+    "photo": null
+  },
+  {
+    "id": "sergio-fabricio-rojas-aguilar",
+    "name": "Sergio Fabricio Rojas-Aguilar",
+    "focus": "Architecture, backend systems & applied AI",
+    "background": "Engineering & architecture",
+    "prior_discipline": "Architecture",
+    "graduation": null,
+    "summary": "Software engineer with a background in architectural and large-scale technical design. His experience with complex building systems and documentation informs a focus on backend development, full-stack applications and practical AI integration.",
+    "skills": [
+      "C++",
+      "Python",
+      "TypeScript",
+      "PostgreSQL",
+      "Node.js",
+      "OpenCV"
+    ],
+    "interests": [
+      "Software engineering",
+      "AI & machine learning",
+      "Cloud & systems"
+    ],
+    "education": [
+      {
+        "degree": "B.S. Applied Computer Science",
+        "school": "University of Colorado Boulder"
+      },
+      {
+        "degree": "B.S. Architecture",
+        "school": "New Jersey Institute of Technology"
+      },
+      {
+        "degree": "Certificate, Full-Stack Development",
+        "school": "Rutgers University · 2023"
+      }
+    ],
+    "experience": [
+      {
+        "title": "CAD Design II & Standards Advocate · Johnson Controls",
+        "description": "Managed technical design and documentation for complex building systems, including 63 floors of One Vanderbilt."
+      },
+      {
+        "title": "Standards and training",
+        "description": "Supports new engineering hires, standardizes technical processes and develops system diagrams."
+      }
+    ],
+    "projects": [
+      {
+        "title": "NLP media analysis",
+        "description": "Built a multi-transformer pipeline for analyzing and visualizing political media bias."
+      },
+      {
+        "title": "Studio automation",
+        "description": "Integrated a multi-camera studio workflow with automated cloud storage."
+      },
+      {
+        "title": "AutoHDR hackathon",
+        "description": "Developed an OpenCV-based approach for correcting distortion in real estate photography."
+      }
+    ],
+    "links": {
+      "GitHub": "https://github.com/Sergrojas29"
+    },
+    "photo": null
+  },
+  {
+    "id": "brianna-rowe",
+    "name": "Brianna Rowe",
+    "focus": "Clinical research & health data science",
+    "background": "Science & healthcare",
+    "prior_discipline": "Applied physiology & exercise science",
+    "graduation": "Expected August 2026",
+    "summary": "Clinical researcher with graduate training in applied physiology and experience in sports medicine and orthopedics. Her computing education complements research design, statistical analysis, clinical data management and machine learning applications in healthcare.",
+    "skills": [
+      "Python",
+      "R",
+      "Statistics",
+      "Clinical research",
+      "Machine learning",
+      "Data analysis"
+    ],
+    "interests": [
+      "Research & data",
+      "AI & machine learning"
+    ],
+    "education": [
+      {
+        "degree": "B.S. Computer Science",
+        "school": "University of Colorado Boulder · Anticipated August 2026"
+      },
+      {
+        "degree": "M.Sc. Applied Physiology",
+        "school": "University of Colorado Colorado Springs · 2023"
+      },
+      {
+        "degree": "B.S. Exercise Science",
+        "school": "North Greenville University · 2020"
+      }
+    ],
+    "experience": [
+      {
+        "title": "Clinical Research Associate · CommonSpirit Sports Medicine",
+        "description": "Collects and analyzes research data and contributes to study planning and scientific writing."
+      },
+      {
+        "title": "Research Services Professional · CU Anschutz",
+        "description": "Supported orthopedic research, study design, data analysis and dissemination."
+      },
+      {
+        "title": "Graduate Teaching Assistant · CU Colorado Springs",
+        "description": "Taught human physiology through lectures and laboratory demonstrations."
+      }
+    ],
+    "projects": [
+      {
+        "title": "Hip-related symptoms & machine learning",
+        "description": "Co-authored a conference poster exploring predictive relationships between patient symptoms, imaging and demographic measures."
+      },
+      {
+        "title": "Post-exercise hemodynamics",
+        "description": "Investigated the influence of muscle and skin temperature on post-exercise hypotension."
+      }
+    ],
+    "links": {
+      "LinkedIn": "https://www.linkedin.com/in/bri-rowe-894489174"
+    },
+    "photo": null
+  },
+  {
+    "id": "samer-shehab",
+    "name": "Samer Shehab",
+    "focus": "Technical talent strategy & technology programs",
+    "background": "Business & technology",
+    "prior_discipline": "Communications, marketing & international business",
+    "graduation": null,
+    "summary": "Talent programs leader with over 12 years of experience connecting technical organizations with university and industry communities. His background combines marketing, business management and computing, with a focus on AI, engineering and research talent engagement.",
+    "skills": [
+      "Recruiting analytics",
+      "Program management",
+      "CRM",
+      "Technical outreach",
+      "Marketing"
+    ],
+    "interests": [
+      "Product & technology",
+      "Research & data"
+    ],
+    "education": [
+      {
+        "degree": "B.Sc. Computer Science",
+        "school": "University of Colorado Boulder"
+      },
+      {
+        "degree": "M.S. Communication Management, Marketing",
+        "school": "University of Southern California"
+      },
+      {
+        "degree": "MBA",
+        "school": "Lincoln University"
+      },
+      {
+        "degree": "B.A. International Business Management",
+        "school": "Limkokwing University"
+      }
+    ],
+    "experience": [
+      {
+        "title": "Lead, Talent Outreach Programs · Roblox",
+        "description": "Leads technical talent outreach and engagement across AI, engineering, research and security."
+      },
+      {
+        "title": "Talent Brand & Recruiting Events Manager · Waymo",
+        "description": "Built talent branding and developed university engagement and technical conference programs."
+      }
+    ],
+    "projects": [
+      {
+        "title": "Technical talent outreach",
+        "description": "Developed targeted campaigns and partnerships around specialized engineering and research communities."
+      },
+      {
+        "title": "Program measurement",
+        "description": "Built metrics and measurement frameworks to connect outreach with recruiting pipeline outcomes."
+      }
+    ],
+    "links": {},
+    "photo": null
+  },
+  {
+    "id": "elysha-smith",
+    "name": "Elysha Smith",
+    "focus": "Cognitive science & software development",
+    "background": "Science & healthcare",
+    "prior_discipline": "Psychology",
+    "graduation": null,
+    "summary": "Psychology graduate with cognitive science research experience and hands-on software development skills. Her work includes designing behavioral experiments, organizing research data and developing backend services; her interests include computational research, robotics and AI.",
+    "skills": [
+      "Python",
+      "Flask",
+      "MongoDB",
+      "REST APIs",
+      "Git",
+      "pytest"
+    ],
+    "interests": [
+      "Research & data",
+      "Software engineering",
+      "AI & machine learning",
+      "Robotics"
+    ],
+    "education": [
+      {
+        "degree": "B.S. Applied Computer Science",
+        "school": "University of Colorado Boulder · In progress in resume"
+      },
+      {
+        "degree": "B.A. Psychology, with distinction",
+        "school": "University of Colorado Boulder"
+      }
+    ],
+    "experience": [
+      {
+        "title": "Research Assistant · Cognitive Experiments Models and Neuroscience Lab",
+        "description": "Executed data collection protocols across simultaneous studies and documented experimental workflows."
+      },
+      {
+        "title": "Research Assistant · Banich Lab and DEL Lab",
+        "description": "Supported behavioral experiments and eye-tracking data organization."
+      }
+    ],
+    "projects": [
+      {
+        "title": "Behavioral research experiment",
+        "description": "Designed a study with 56 participants and analyzed reaction-time data and cognitive interference."
+      },
+      {
+        "title": "Full-stack software engineering project",
+        "description": "Developed a Python/Flask/MongoDB backend and implemented and tested REST endpoints."
+      }
+    ],
+    "links": {
+      "GitHub": "https://github.com/elsm2558"
+    },
+    "photo": null
+  },
+  {
+    "id": "sarah-suliman",
+    "name": "Sarah Suliman",
+    "focus": "Front-end development & user experience",
+    "background": "Humanities & information",
+    "prior_discipline": "Ethnic studies",
+    "graduation": "Expected August 2026",
+    "summary": "Computer science student with a background in ethnic studies and classroom teaching. Her interests include front-end development and user experience, and her projects connect responsive web design with custom data structures and interactive applications.",
+    "skills": [
+      "React",
+      "JavaScript",
+      "Python",
+      "Flask",
+      "HTML/CSS",
+      "Figma"
+    ],
+    "interests": [
+      "Software engineering",
+      "Research & data"
+    ],
+    "education": [
+      {
+        "degree": "B.S. Computer Science",
+        "school": "University of Colorado Boulder · Expected August 2026"
+      },
+      {
+        "degree": "B.A. Ethnic Studies",
+        "school": "University of Colorado Boulder · 2022"
+      },
+      {
+        "degree": "Data Science Certification",
+        "school": "University of Colorado Boulder"
+      }
+    ],
+    "experience": [
+      {
+        "title": "Middle School Math Teacher · Omar D. Blair Charter School",
+        "description": "Used assessment data to identify learning gaps and support academic growth for more than 70 students."
+      },
+      {
+        "title": "Leadership Intern · Dangers of the Mind",
+        "description": "Supported educational programming, workshops and community outreach."
+      }
+    ],
+    "projects": [
+      {
+        "title": "Talent Trail",
+        "description": "Developed responsive React interfaces for a career exploration and skill assessment platform."
+      },
+      {
+        "title": "Beauty Search",
+        "description": "Built a trie-based product lookup tool with prefix search, category filters and suggestions."
+      },
+      {
+        "title": "Image processing tool",
+        "description": "Developed an OpenCV application with grayscale, blur, sharpening and edge detection."
+      }
+    ],
+    "links": {},
+    "photo": null
+  },
+  {
+    "id": "lisa-wilder",
+    "name": "Lisa Wilder",
+    "focus": "Software engineering & applied machine learning",
+    "background": "Science & healthcare",
+    "prior_discipline": "Cell biology & physiology",
+    "graduation": "Expected December 2027",
+    "summary": "Applied computer science student with a life sciences background and experience in biotechnology-sector programs. Her technical projects span software engineering, machine learning, bioinformatics and AI-assisted applications, with a particular emphasis on testing and evaluation.",
+    "skills": [
+      "C++",
+      "Python",
+      "Scala",
+      "SQL",
+      "scikit-learn",
+      "TensorFlow"
+    ],
+    "interests": [
+      "Software engineering",
+      "AI & machine learning",
+      "Research & data"
+    ],
+    "education": [
+      {
+        "degree": "B.S. Applied Computer Science",
+        "school": "University of Colorado Boulder · Expected December 2027"
+      },
+      {
+        "degree": "B.S. Cell Biology & Physiology",
+        "school": "University of Wisconsin Whitewater"
+      },
+      {
+        "degree": "Machine Learning Foundations Certificate",
+        "school": "Cornell and Break Through Tech · 2026"
+      }
+    ],
+    "experience": [
+      {
+        "title": "Member Success & Events Manager · Colorado BioScience Association and Institute",
+        "description": "Managed programs, events and process improvements across a biotechnology-sector network."
+      },
+      {
+        "title": "Break Through Tech Fellow",
+        "description": "Applied machine learning training and collaborative technical project experience."
+      }
+    ],
+    "projects": [
+      {
+        "title": "Ripple event orchestrator",
+        "description": "Built an AI-assisted event planning application; winner of Best Tech at a November 2026 hackathon."
+      },
+      {
+        "title": "Satellite imagery cloud detection",
+        "description": "Contributed to a team project evaluating cloud detection in high-resolution satellite imagery."
+      },
+      {
+        "title": "Sequence alignment",
+        "description": "Implemented a unit-tested C++ tool for DNA and RNA sequence alignment."
+      }
+    ],
+    "links": {
+      "LinkedIn": "https://linkedin.com/in/lisa-wilder-dev",
+      "GitHub": "https://github.com/Wilder407"
+    },
+    "photo": null
+  },
+  {
+    "id": "johann-zaroli",
+    "name": "Johann Zaroli",
+    "focus": "Molecular biology, full-stack development & applied AI",
+    "background": "Science & healthcare",
+    "prior_discipline": "Molecular biology & chemistry",
+    "graduation": null,
+    "summary": "Software developer with graduate training in molecular biology and professional experience in technology business development. His work connects scientific rigor and enterprise experience with full-stack applications, applied machine learning and data-driven systems.",
+    "skills": [
+      "TypeScript",
+      "Python",
+      "React",
+      "Node.js",
+      "GraphQL",
+      "MongoDB"
+    ],
+    "interests": [
+      "Software engineering",
+      "AI & machine learning",
+      "Research & data"
+    ],
+    "education": [
+      {
+        "degree": "Post-Baccalaureate Applied Computer Science",
+        "school": "University of Colorado Boulder"
+      },
+      {
+        "degree": "M.S. Molecular Biology",
+        "school": "San José State University"
+      },
+      {
+        "degree": "B.S. Molecular Biology; minor in Chemistry",
+        "school": "San José State University"
+      },
+      {
+        "degree": "Full-Stack Coding Bootcamp",
+        "school": "University of Denver"
+      }
+    ],
+    "experience": [
+      {
+        "title": "Full-Stack Development Consultant · SalesLair",
+        "description": "Designed and built a B2B marketplace from initial concept to production."
+      },
+      {
+        "title": "Technology industry experience · Oro Labs, Kondor, SAP and others",
+        "description": "Experience in entrepreneurship, enterprise software and business development."
+      },
+      {
+        "title": "Associate Research Scientist · San José State University",
+        "description": "Conducted experimental molecular biology research."
+      }
+    ],
+    "projects": [
+      {
+        "title": "Prospectorz marketplace",
+        "description": "Designed and implemented a full-stack B2B platform with messaging, workflows and analytics."
+      },
+      {
+        "title": "Neurosymbolic AI underwriting prototype",
+        "description": "Combined machine learning and ontology-based reasoning in a developing web application."
+      },
+      {
+        "title": "Rolling median filter",
+        "description": "Implemented and compared algorithms for real-time sensor noise reduction."
+      }
+    ],
+    "links": {
+      "Project website": "https://app.prospectorz.com"
+    },
+    "photo": null
+  }
+]
